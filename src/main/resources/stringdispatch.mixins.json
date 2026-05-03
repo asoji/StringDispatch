@@ -1,0 +1,11 @@
+﻿{
+  "required": true,
+  "package": "gay.asoji.stringdispatch.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "TripWireHookBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
