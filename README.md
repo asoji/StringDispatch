@@ -12,7 +12,7 @@ i am **never** touching neoforge ever again i fucking hated setting this shit up
 im only doing this because the realization that i couldnt string dupe glitch on a server i play on pissed me off for an
 effectively harmless glitch. and then finding out the NEO fucking did it PISSED ME OFF.
 
-this should work for 21.1 and higher, on NF version 21.1.219 and higher
+this should work for 21.1, on NF version 21.1.219 and higher, further version support later
 
 # License
 
