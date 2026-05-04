@@ -13,7 +13,7 @@
     "issues": "${mod_sources}/issues"
   },
   "license": "WTFPL",
-  "icon": "icon.png",
+  "icon": "assets/stringdispatch/icon.png",
   "environment": "*",
   "entrypoints": {
     "main": [
