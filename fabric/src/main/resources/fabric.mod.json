@@ -12,7 +12,7 @@
     "sources": "${mod_sources}",
     "issues": "${mod_sources}/issues"
   },
-  "license": "MIT",
+  "license": "WTFPL",
   "icon": "icon.png",
   "environment": "*",
   "entrypoints": {

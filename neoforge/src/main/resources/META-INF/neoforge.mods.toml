@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="[1,)"
-license="MIT"
+license="WTFPL"
 issueTrackerURL="${mod_sources}/issues"
 
 [[mods]]
@@ -8,7 +8,7 @@ modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
 logoFile="icon.png"
-authors="BluSpring"
+authors="asojidev, BluSpring"
 description='''
     ${mod_description}
     '''
